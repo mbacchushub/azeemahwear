@@ -15,24 +15,26 @@ const playfair = Playfair_Display({
   variable: '--font-playfair',
 })
 
+// Keep your existing metadata here (lines 1-17)
 export const metadata: Metadata = {
-  title: 'Faithful Threads - Faith-Forward Streetwear',
+  title: 'AzeemahWear - Faith-Forward Streetwear',
   description: 'Empowering Islamic streetwear with catchphrases like "Faith Over Fear" and "Modest & Mighty". Premium modest fashion for the modern Muslim.',
   keywords: 'Islamic streetwear, modest fashion, faith-based clothing, Muslim fashion, empowering catchphrases',
-  authors: [{ name: 'Faithful Threads' }],
+  authors: [{ name: 'AzeemahWear' }],
   openGraph: {
-    title: 'Faithful Threads - Faith-Forward Streetwear',
+    title: 'AzeemahWear - Faith-Forward Streetwear',
     description: 'Empowering Islamic streetwear with catchphrases like "Faith Over Fear" and "Modest & Mighty".',
     type: 'website',
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Faithful Threads - Faith-Forward Streetwear',
+    title: 'AzeemahWear - Faith-Forward Streetwear',
     description: 'Empowering Islamic streetwear with catchphrases like "Faith Over Fear" and "Modest & Mighty".',
   },
 }
 
+// ADD THIS MISSING PART:
 export default function RootLayout({
   children,
 }: {

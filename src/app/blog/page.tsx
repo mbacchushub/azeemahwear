@@ -14,7 +14,7 @@ const BlogPage = () => {
     {
       id: 1,
       title: '5 Ways to Style Your Hijab for Every Occasion',
-      excerpt: 'From casual coffee dates to formal events, discover versatile hijab styling techniques that complement your Faithful Threads pieces.',
+      excerpt: 'From casual coffee dates to formal events, discover versatile hijab styling techniques that complement your AzeemahWear pieces.',
       image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=600&h=400&fit=crop',
       author: 'Amina Hassan',
       date: '2024-01-15',
@@ -110,7 +110,7 @@ const BlogPage = () => {
             className="text-center max-w-3xl mx-auto"
           >
             <h1 className="font-display text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
-              The Faithful Threads Blog
+              The AzeemahWear Blog
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed">
               Style inspiration, empowerment stories, and insights into modest fashion 

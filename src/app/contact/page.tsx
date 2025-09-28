@@ -88,7 +88,7 @@ const ContactPage = () => {
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed">
               We'd love to hear from you! Whether you have questions about our products, 
-              need styling advice, or want to share your Faithful Threads story, we're here to help.
+              need styling advice, or want to share your AzeemahWear story, we're here to help.
             </p>
           </motion.div>
         </div>

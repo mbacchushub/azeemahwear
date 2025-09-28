@@ -13,7 +13,7 @@ const testimonials = [
     location: 'New York, NY',
     image: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face',
     rating: 5,
-    text: "Faithful Threads perfectly captures my style - modest yet trendy. The 'Faith Over Fear' hoodie is my go-to for both work and weekend. Quality is amazing!",
+    text: "AzeemahWear perfectly captures my style - modest yet trendy. The 'Faith Over Fear' hoodie is my go-to for both work and weekend. Quality is amazing!",
     product: 'Faith Over Fear Hoodie'
   },
   {
@@ -43,7 +43,7 @@ const testimonials = [
     location: 'London, UK',
     image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face',
     rating: 5,
-    text: "Faithful Threads understands the modern Muslim woman. The pieces are versatile, empowering, and beautifully made. I feel confident and authentic wearing them.",
+    text: "AzeemahWear understands the modern Muslim woman. The pieces are versatile, empowering, and beautifully made. I feel confident and authentic wearing them.",
     product: 'Modest & Mighty Collection'
   }
 ]
@@ -54,7 +54,7 @@ const celebrities = [
     name: 'Halima Aden',
     role: 'Model & Activist',
     image: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=300&h=400&fit=crop&crop=face',
-    quote: "Faithful Threads represents everything I stand for - modesty with confidence and style.",
+    quote: "AzeemahWear represents everything I stand for - modesty with confidence and style.",
     videoThumbnail: true
   },
   {

@@ -47,7 +47,7 @@ const AboutSection = () => {
             
             <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
               <p>
-                Faithful Threads was born from a simple belief: that modest fashion should be 
+                AzeemahWear was born from a simple belief: that modest fashion should be 
                 empowering, accessible, and unapologetically bold. Founded by Muslim women for 
                 Muslim women, we understand the unique challenges of finding clothing that 
                 reflects both your style and your values.
@@ -100,7 +100,7 @@ const AboutSection = () => {
                   "Modesty is not about hiding yourself. It's about revealing your character."
                 </p>
                 <p className="text-sage-600 text-sm font-semibold">
-                  - Faithful Threads Founder
+                  - AzeemahWear Founder
                 </p>
               </div>
             </div>

@@ -67,13 +67,12 @@ const AboutPage = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-center max-w-4xl mx-auto"
           >
             <h1 className="font-display text-5xl sm:text-6xl font-bold text-gray-900 mb-6">
               Our Story
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed">
-              Faithful Threads was born from a simple belief: that modest fashion should empower, 
+              AzeemahWear was born from a simple belief: that modest fashion should empower, 
               inspire, and celebrate the beautiful diversity of Muslim women worldwide.
             </p>
           </motion.div>
@@ -207,7 +206,7 @@ const AboutPage = () => {
               Meet Our Team
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              The passionate women behind Faithful Threads
+              The passionate women behind AzeemahWear
             </p>
           </motion.div>
 

@@ -37,10 +37,10 @@ const Navbar = () => {
             {/* Logo */}
             <Link href="/" className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-gradient-to-br from-sage-600 to-accent-500 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">FT</span>
+                <span className="text-white font-bold text-sm">AW</span>
               </div>
               <span className="font-display font-semibold text-xl text-gray-900">
-                Faithful Threads
+                AzeemahWear
               </span>
             </Link>
 

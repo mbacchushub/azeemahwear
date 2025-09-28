@@ -3,9 +3,9 @@ import { Product } from '@/contexts/CartContext'
 export const products: Product[] = [
   {
     id: '1',
-    name: 'Faith Over Fear Hoodie',
+    name: 'Azeemah Original',
     price: 65,
-    image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&h=600&fit=crop',
+    image: '/images/products/azeemahtee.png',
     category: 'hoodies',
     catchphrase: 'Faith Over Fear',
     description: 'Premium cotton blend hoodie with empowering message. Perfect for daily wear and making a statement.',
